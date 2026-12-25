@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-dpkg-dev"
+tier = 2
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "SigmaOS Debian-compatible source/binary package build & control-metadata toolchain (dpkg-buildpackage, dpkg-source, dpkg-gencontrol, dpkg-shlibdeps, dpkg-genchanges)"
+upstream = []
+
+[contract]
+provides = ["dpkg-dev","dpkg-buildpackage" "dpkg-source","dpkg-gencontrol" "dpkg-genchanges"]
+depends_on = ["SigmaOS-packages","SigmaOS-apt-cache"]
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
