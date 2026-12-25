@@ -1,0 +1,18 @@
+# SigmaOS-dpkg-dev
+
+SigmaOS source and binary package build & control-metadata toolchain (`sigmaos-dpkg-dev`).
+
+## Capabilities
+
+- **Control & Deb822 Validation (`validate-control`):** Parses source and binary stanzas, validates package names, target architectures (`any`, `all`, `amd64`, `arm64`, `riscv64`), and required metadata fields.
+- **Substvars & Binary Control Generation (`gencontrol`):** Expands `${source:Version}`, `${binary:Version}`, `${shlibs:Depends}`, and `${misc:Depends}` into deterministic binary `control` files.
+- **SHA-256 Upload Manifests (`genchanges`):** Computes pure-Rust SHA-256 digests and sizes across build artifacts to emit `Format: 1.8` `.changes` manifests.
+- **Build Pipeline Planner (`buildpackage`):** Validates pinned suites (rejecting floating suites such as `stable` or `testing`), rejects `..` path traversal, defaults to `--dry-run`, and supports `--apply` and `--json`.
+
+## Verification
+
+```sh
+cargo fmt --check
+cargo clippy --offline --all-targets -- -D warnings
+cargo test --offline
+```
