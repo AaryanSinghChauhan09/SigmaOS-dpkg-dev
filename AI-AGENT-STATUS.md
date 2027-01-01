@@ -8,18 +8,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-dpkg-dev
 - **Description:** SigmaOS Debian-compatible source/binary package build & control-metadata toolchain (dpkg-buildpackage, dpkg-source, dpkg-gencontrol, dpkg-genchanges)
-- **Implementation:** Rust — 3 source file(s), ~1048 LOC
+- **Implementation:** Rust — 3 source file(s), ~1048 LOC + 1 shell script(s), ~54 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore: scaffold SigmaOS-dpkg-dev component (2026-12-25)
-- **Working tree:** 11 uncommitted change(s)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-dev.git
 - **Unpushed commits:** 0
-- **Registry:** NOT in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Registry:** declared in COMPONENTS.toml
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** dpkg-dev, dpkg-buildpackage, dpkg-source, dpkg-gencontrol, dpkg-genchanges
 - **Depends on:** SigmaOS-packages, SigmaOS-apt-cache
 
