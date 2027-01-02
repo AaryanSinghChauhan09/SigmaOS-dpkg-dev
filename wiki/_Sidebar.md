@@ -1,6 +1,6 @@
 ## SigmaOS-dpkg-dev
 
-- [Home](Home.md) — SigmaOS-dpkg-dev Wiki
+- [Home](Home.md)
 - [DPKG-DEV_Wiki](DPKG-DEV_Wiki.md) — SigmaOS-dpkg-dev Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-dpkg-dev — Regression Matrix
 - [SIGMAOS-DPKG-DEV_Wiki](SIGMAOS-DPKG-DEV_Wiki.md) — SigmaOS-SigmaOS-dpkg-dev Component Wiki
